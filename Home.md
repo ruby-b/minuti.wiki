@@ -10,3 +10,8 @@
 |human-toyama| 富山                    | ヒューマンクリエイト          |
 
 * Leader: 磯崎
+
+
+## web site
+
+http://minuti.ruby.iijgio.com/users
