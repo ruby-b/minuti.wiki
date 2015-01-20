@@ -1,4 +1,4 @@
-# Welcome to the minuti wiki!
+# minuti wiki
 
 ## members
 
