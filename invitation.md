@@ -1,0 +1,1 @@
+https://idobata.io/organizations/ruby-b-developers/invitation/84a5cfab-7199-4fd1-a1f5-c099ec7c0706
